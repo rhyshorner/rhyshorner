@@ -10,20 +10,6 @@ My independent projects extend into full-stack platforms, embedded firmware, ele
 
 I'm currently completing a Bachelor of Information and Communications Technology, majoring in Software Development, at Western Sydney University.
 
-## Current projects
-
-### Horner Dashboard
-A self-hosted family management platform exploring multi-tenant architecture, identity management, secure authentication and collaborative tools.
-
-### FPS Controller
-A custom keyboard and trackpad gaming controller combining embedded C firmware, Raspberry Pi Pico, USB HID, I²C communication, desktop configuration software and 3D-printed hardware.
-
-### VHS Digitising Shop
-An independently operated digitisation business combining customer-facing web development, digital media workflows and practical commercial experience.
-
-### HaileyDaddyOneBlock
-A custom Minecraft Bedrock add-on exploring game mechanics, procedural systems, entity development and digital asset creation.
-
 ## Technical capabilities
 
 **Software development:** C#, .NET, ASP.NET Core, JavaScript, TypeScript, Python, C
