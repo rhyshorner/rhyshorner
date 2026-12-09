@@ -1,26 +1,30 @@
 # Rhys Horner
 
-**Software Developer | Full-Stack Development & Embedded Systems**
+**Software Engineer | .NET, Full-Stack Development & Systems Integration**
 
 Sydney, Australia · [rhyshorner.com](https://rhyshorner.com)
 
-I'm a software developer with professional experience building business applications, system integrations and automation solutions.
+I'm a software engineer with professional experience designing, developing and maintaining business applications, integrated systems and automation solutions.
 
-My independent projects extend into full-stack platforms, embedded firmware, electronics and hardware prototyping. I enjoy solving practical problems through software and engineering.
+My work spans full-stack application development, backend services, API integrations, database systems and software architecture, with an emphasis on reliability, security and maintainability.
+
+Beyond my professional work, I develop independent engineering projects spanning self-hosted platforms, embedded firmware, electronics and hardware prototyping. I'm particularly interested in solving practical problems through thoughtful engineering and end-to-end system development.
 
 I'm currently completing a Bachelor of Information and Communications Technology, majoring in Software Development, at Western Sydney University.
 
 ## Technical capabilities
 
-**Software development:** C#, .NET, ASP.NET Core, JavaScript, TypeScript, Python, C
+**Software engineering:** C#, .NET, ASP.NET Core, JavaScript, TypeScript, Python, C
 
-**Data and infrastructure:** SQL Server, PostgreSQL, REST APIs, Docker, Linux, Proxmox, GitHub Actions
+**Application development:** Full-stack development, backend services, REST APIs, desktop applications, systems integration
 
-**Embedded systems and hardware:** Raspberry Pi Pico, USB HID, I²C, Serial Communication, Fusion 360, 3D Printing
+**Data and infrastructure:** SQL Server, PostgreSQL, Docker, Linux, Proxmox, GitHub Actions
+
+**Embedded systems and hardware:** Raspberry Pi Pico, USB HID, I²C, serial communication, Fusion 360, 3D printing
 
 ## Engineering interests
 
-Software architecture · Secure application development · Systems integration · Embedded systems · Hardware–software interaction
+Software architecture · Secure application development · Distributed systems · Systems integration · Embedded systems · Hardware–software interaction
 
 ## Connect
 
